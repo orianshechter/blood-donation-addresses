@@ -348,7 +348,7 @@
       },
       {
         "timestamp_start": "2026-12-15T06:30:00.000Z",
-        "timestamp_end": "2026-12-15T12:30:00.000Z",
+        "timestamp_end": "2026-12-15T19:00:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/DA1D04F7-F5DC-4646-89F7-919DCEBE2545"
       },
       {
@@ -492,6 +492,34 @@
   },
   {
     "address": {
+      "unformatted": "עפולה, מרכז הרפואי העמק לובי קפיטריה",
+      "location": {
+        "lat": 32.6210762,
+        "lng": 35.3165964
+      },
+      "formatted": "שדרות יצחק רבין 21, עפולה, 1834111, ישראל",
+      "city": "עפולה"
+    },
+    "times": [
+      {
+        "timestamp_start": "2026-12-01T07:00:00.000Z",
+        "timestamp_end": "2026-12-01T13:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/F611967D-04C2-456D-81AC-656C66D6633D"
+      },
+      {
+        "timestamp_start": "2026-12-02T07:00:00.000Z",
+        "timestamp_end": "2026-12-02T13:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/1D41B7D6-AC1B-4CBA-A22D-3726EE32083C"
+      },
+      {
+        "timestamp_start": "2026-12-06T07:00:00.000Z",
+        "timestamp_end": "2026-12-06T13:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/81163CEF-403C-4525-B193-8580C3F589A7"
+      }
+    ]
+  },
+  {
+    "address": {
       "unformatted": "רמת גולן 4 פתח תקווה, מתנ\"ס תקומה",
       "location": {
         "lat": 32.0929506,
@@ -538,34 +566,6 @@
         "timestamp_start": "2026-12-23T07:00:00.000Z",
         "timestamp_end": "2026-12-23T13:00:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/24D18601-2C61-417E-B511-030165DB5FD5"
-      }
-    ]
-  },
-  {
-    "address": {
-      "unformatted": "עפולה, מרכז הרפואי העמק לובי קפיטריה",
-      "location": {
-        "lat": 32.6210762,
-        "lng": 35.3165964
-      },
-      "formatted": "שדרות יצחק רבין 21, עפולה, 1834111, ישראל",
-      "city": "עפולה"
-    },
-    "times": [
-      {
-        "timestamp_start": "2026-12-01T07:00:00.000Z",
-        "timestamp_end": "2026-12-01T13:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/F611967D-04C2-456D-81AC-656C66D6633D"
-      },
-      {
-        "timestamp_start": "2026-12-02T07:00:00.000Z",
-        "timestamp_end": "2026-12-02T13:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/1D41B7D6-AC1B-4CBA-A22D-3726EE32083C"
-      },
-      {
-        "timestamp_start": "2026-12-06T07:00:00.000Z",
-        "timestamp_end": "2026-12-06T13:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/81163CEF-403C-4525-B193-8580C3F589A7"
       }
     ]
   },
@@ -865,24 +865,6 @@
   },
   {
     "address": {
-      "unformatted": "מתנ\"ס",
-      "location": {
-        "lat": 33.44852903890945,
-        "lng": 32.05693494134149
-      },
-      "formatted": "bad_address",
-      "city": ""
-    },
-    "times": [
-      {
-        "timestamp_start": "2026-12-02T14:00:00.000Z",
-        "timestamp_end": "2026-12-02T19:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/FE711DB4-C8EA-427B-8678-BE0B67C51213"
-      }
-    ]
-  },
-  {
-    "address": {
       "unformatted": "חיפה, אוניברסיטת חיפה - בנין ראשי קומה 600 ליד קפה גרדן",
       "location": {
         "lat": 32.7620624,
@@ -901,6 +883,24 @@
         "timestamp_start": "2026-12-03T07:30:00.000Z",
         "timestamp_end": "2026-12-03T13:30:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/17E39A67-F55F-4A65-855C-A8AE1B56CA94"
+      }
+    ]
+  },
+  {
+    "address": {
+      "unformatted": "מתנ\"ס",
+      "location": {
+        "lat": 33.44852903890945,
+        "lng": 32.05693494134149
+      },
+      "formatted": "bad_address",
+      "city": ""
+    },
+    "times": [
+      {
+        "timestamp_start": "2026-12-02T14:00:00.000Z",
+        "timestamp_end": "2026-12-02T19:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/FE711DB4-C8EA-427B-8678-BE0B67C51213"
       }
     ]
   },
@@ -1101,42 +1101,6 @@
   },
   {
     "address": {
-      "unformatted": "מינץ 7 נתניה, תחנת מד\"א נתניה, - תחנת מד\"א",
-      "location": {
-        "lat": 32.3284579,
-        "lng": 34.8645215
-      },
-      "formatted": "בנימין מינץ 7, נתניה, ישראל",
-      "city": "נתניה"
-    },
-    "times": [
-      {
-        "timestamp_start": "2026-12-04T06:30:00.000Z",
-        "timestamp_end": "2026-12-04T10:30:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/E041DD8B-AD02-48DC-A9E1-FE1461579DCC"
-      }
-    ]
-  },
-  {
-    "address": {
-      "unformatted": "הרוקמים 1 חולון, בתחנת מד\"א חולון, - תחנת מד\"א",
-      "location": {
-        "lat": 32.01079717106096,
-        "lng": 34.79731848820997
-      },
-      "formatted": "הרוקמים, חולון, ישראל",
-      "city": "חולון"
-    },
-    "times": [
-      {
-        "timestamp_start": "2026-12-04T06:00:00.000Z",
-        "timestamp_end": "2026-12-04T10:30:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/5804093E-215F-4823-A32A-0ABE38BAEED6"
-      }
-    ]
-  },
-  {
-    "address": {
       "unformatted": "אביאור 7 חדרה, תחנת מד\"א חדרה, - תחנת מד\"א",
       "location": {
         "lat": 32.4445161,
@@ -1165,6 +1129,42 @@
         "timestamp_start": "2026-12-25T06:00:00.000Z",
         "timestamp_end": "2026-12-25T10:30:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/0B5E5A75-7853-4275-859F-EF4E330EF78A"
+      }
+    ]
+  },
+  {
+    "address": {
+      "unformatted": "הרוקמים 1 חולון, בתחנת מד\"א חולון, - תחנת מד\"א",
+      "location": {
+        "lat": 32.01079717106096,
+        "lng": 34.79731848820997
+      },
+      "formatted": "הרוקמים, חולון, ישראל",
+      "city": "חולון"
+    },
+    "times": [
+      {
+        "timestamp_start": "2026-12-04T06:00:00.000Z",
+        "timestamp_end": "2026-12-04T10:30:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/5804093E-215F-4823-A32A-0ABE38BAEED6"
+      }
+    ]
+  },
+  {
+    "address": {
+      "unformatted": "מינץ 7 נתניה, תחנת מד\"א נתניה, - תחנת מד\"א",
+      "location": {
+        "lat": 32.3284579,
+        "lng": 34.8645215
+      },
+      "formatted": "בנימין מינץ 7, נתניה, ישראל",
+      "city": "נתניה"
+    },
+    "times": [
+      {
+        "timestamp_start": "2026-12-04T06:30:00.000Z",
+        "timestamp_end": "2026-12-04T10:30:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/E041DD8B-AD02-48DC-A9E1-FE1461579DCC"
       }
     ]
   },
@@ -1570,6 +1570,24 @@
   },
   {
     "address": {
+      "unformatted": "טבריה, לובי בנין טריגבוהוף",
+      "location": {
+        "lat": 32.795859,
+        "lng": 35.530973
+      },
+      "formatted": "טבריה, ישראל",
+      "city": "טבריה"
+    },
+    "times": [
+      {
+        "timestamp_start": "2026-12-09T07:00:00.000Z",
+        "timestamp_end": "2026-12-09T13:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/C347F181-A41C-4724-8678-8E43F0E7C429"
+      }
+    ]
+  },
+  {
+    "address": {
       "unformatted": "שכטמן 10 חדרה, מתחם קניות מול החוף וילג'",
       "location": {
         "lat": 32.4417243,
@@ -1588,24 +1606,6 @@
         "timestamp_start": "2026-12-09T07:30:00.000Z",
         "timestamp_end": "2026-12-09T13:30:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/2695EC26-C211-48CA-A925-4951FC701B01"
-      }
-    ]
-  },
-  {
-    "address": {
-      "unformatted": "טבריה, לובי בנין טריגבוהוף",
-      "location": {
-        "lat": 32.795859,
-        "lng": 35.530973
-      },
-      "formatted": "טבריה, ישראל",
-      "city": "טבריה"
-    },
-    "times": [
-      {
-        "timestamp_start": "2026-12-09T07:00:00.000Z",
-        "timestamp_end": "2026-12-09T13:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/C347F181-A41C-4724-8678-8E43F0E7C429"
       }
     ]
   },
@@ -1868,24 +1868,6 @@
   },
   {
     "address": {
-      "unformatted": "נוב, אולם מתחת לביהכנ\"ס",
-      "location": {
-        "lat": 32.832852,
-        "lng": 35.783574
-      },
-      "formatted": "נוב",
-      "city": "נוב"
-    },
-    "times": [
-      {
-        "timestamp_start": "2026-12-15T14:00:00.000Z",
-        "timestamp_end": "2026-12-15T19:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/015E068D-BD83-4B4A-A82E-4F6F98F1D982"
-      }
-    ]
-  },
-  {
-    "address": {
       "unformatted": "שד' שאול המלך 8 תל אביב יפו, אמות המשפט במכון הפילטיס",
       "location": {
         "lat": 32.0753205,
@@ -1899,6 +1881,24 @@
         "timestamp_start": "2026-12-15T08:00:00.000Z",
         "timestamp_end": "2026-12-15T13:00:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/5F510DAA-1FF9-4642-8308-00E295A5908D"
+      }
+    ]
+  },
+  {
+    "address": {
+      "unformatted": "נוב, אולם מתחת לביהכנ\"ס",
+      "location": {
+        "lat": 32.832852,
+        "lng": 35.783574
+      },
+      "formatted": "נוב",
+      "city": "נוב"
+    },
+    "times": [
+      {
+        "timestamp_start": "2026-12-15T14:00:00.000Z",
+        "timestamp_end": "2026-12-15T19:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/015E068D-BD83-4B4A-A82E-4F6F98F1D982"
       }
     ]
   },
@@ -1989,6 +1989,24 @@
         "timestamp_start": "2026-12-17T14:30:00.000Z",
         "timestamp_end": "2026-12-17T19:00:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/34579B86-75EB-42B5-AD14-AEF71BCCFDB2"
+      }
+    ]
+  },
+  {
+    "address": {
+      "unformatted": "מג'דל שמס, מרכז חוסן אזורי",
+      "location": {
+        "lat": 33.2690961,
+        "lng": 35.772122
+      },
+      "formatted": "מג'דל שמס",
+      "city": "מג'דל שמס"
+    },
+    "times": [
+      {
+        "timestamp_start": "2026-12-20T12:00:00.000Z",
+        "timestamp_end": "2026-12-20T18:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/7BB482F0-F36C-483A-85D7-30A23003502E"
       }
     ]
   },
