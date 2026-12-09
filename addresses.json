@@ -297,6 +297,24 @@
   },
   {
     "address": {
+      "unformatted": "אשקלון, קוסמוס אשקלון - צומת סילבר בסמוך לרשת יוניברס",
+      "location": {
+        "lat": 31.6748007,
+        "lng": 34.6060214
+      },
+      "formatted": "פאוור סנטר, צומת, כפר סילבר, ישראל",
+      "city": "אשקלון"
+    },
+    "times": [
+      {
+        "timestamp_start": "2026-12-09T07:00:00.000Z",
+        "timestamp_end": "2026-12-09T15:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/C1D81FB6-4D66-4A5E-AA56-4CE6CC1E3050"
+      }
+    ]
+  },
+  {
+    "address": {
       "unformatted": "סח'נין, צופים סחנין - כנסיה חדשה לכיוון איצטדיון",
       "location": {
         "lat": 32.8621403,
@@ -735,14 +753,14 @@
     },
     "times": [
       {
-        "timestamp_start": "2026-12-10T14:00:00.000Z",
-        "timestamp_end": "2026-12-10T19:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/39DF3A74-4CA1-4907-ACD7-0FAA5CB7EFDB"
-      },
-      {
         "timestamp_start": "2026-12-10T07:30:00.000Z",
         "timestamp_end": "2026-12-10T13:30:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/5979F4D6-AE7E-4B3D-8879-637EC96FCEDF"
+      },
+      {
+        "timestamp_start": "2026-12-10T14:00:00.000Z",
+        "timestamp_end": "2026-12-10T19:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/39DF3A74-4CA1-4907-ACD7-0FAA5CB7EFDB"
       }
     ]
   },
@@ -915,39 +933,6 @@
   },
   {
     "address": {
-      "unformatted": "חיפה, רח' יצחק שדה 10 (תחנה נגישה), - תחנת מד\"א",
-      "location": {
-        "lat": 32.824678,
-        "lng": 34.9882598
-      },
-      "formatted": "יצחק שדה 10, חיפה, ישראל",
-      "city": "חיפה"
-    },
-    "times": [
-      {
-        "timestamp_start": "2026-12-11T06:00:00.000Z",
-        "timestamp_end": "2026-12-11T10:30:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/0D4E72A9-518B-426B-83A9-1893B9FA09E6"
-      },
-      {
-        "timestamp_start": "2026-12-18T06:00:00.000Z",
-        "timestamp_end": "2026-12-18T10:30:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/09CD12F2-F6E1-4AC6-AE38-25E5F0EAA579"
-      },
-      {
-        "timestamp_start": "2026-12-25T06:00:00.000Z",
-        "timestamp_end": "2026-12-25T10:30:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/1DEC5691-4196-4640-9280-3B34345AE951"
-      },
-      {
-        "timestamp_start": "2027-01-01T06:00:00.000Z",
-        "timestamp_end": "2027-01-01T10:30:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/BC244DF8-7970-4DD9-909E-84B602EF8798"
-      }
-    ]
-  },
-  {
-    "address": {
       "unformatted": "אביאור 7 חדרה, תחנת מד\"א חדרה, - תחנת מד\"א",
       "location": {
         "lat": 32.4445161,
@@ -981,6 +966,39 @@
         "timestamp_start": "2027-01-08T06:00:00.000Z",
         "timestamp_end": "2027-01-08T10:30:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/4D92164F-3187-411F-BF7A-2339B28624E9"
+      }
+    ]
+  },
+  {
+    "address": {
+      "unformatted": "חיפה, רח' יצחק שדה 10 (תחנה נגישה), - תחנת מד\"א",
+      "location": {
+        "lat": 32.824678,
+        "lng": 34.9882598
+      },
+      "formatted": "יצחק שדה 10, חיפה, ישראל",
+      "city": "חיפה"
+    },
+    "times": [
+      {
+        "timestamp_start": "2026-12-11T06:00:00.000Z",
+        "timestamp_end": "2026-12-11T10:30:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/0D4E72A9-518B-426B-83A9-1893B9FA09E6"
+      },
+      {
+        "timestamp_start": "2026-12-18T06:00:00.000Z",
+        "timestamp_end": "2026-12-18T10:30:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/09CD12F2-F6E1-4AC6-AE38-25E5F0EAA579"
+      },
+      {
+        "timestamp_start": "2026-12-25T06:00:00.000Z",
+        "timestamp_end": "2026-12-25T10:30:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/1DEC5691-4196-4640-9280-3B34345AE951"
+      },
+      {
+        "timestamp_start": "2027-01-01T06:00:00.000Z",
+        "timestamp_end": "2027-01-01T10:30:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/BC244DF8-7970-4DD9-909E-84B602EF8798"
       }
     ]
   },
@@ -1032,6 +1050,24 @@
   },
   {
     "address": {
+      "unformatted": "בית אלפא, מועדון",
+      "location": {
+        "lat": 32.5155772,
+        "lng": 35.4294417
+      },
+      "formatted": "בית אלפא, ישראל",
+      "city": "בית אלפא"
+    },
+    "times": [
+      {
+        "timestamp_start": "2026-12-13T14:30:00.000Z",
+        "timestamp_end": "2026-12-13T18:30:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/3721D300-05B5-49BE-8ADD-1D533FE0C6DF"
+      }
+    ]
+  },
+  {
+    "address": {
       "unformatted": "פרדס חנה כרכור, בית יד לבנים",
       "location": {
         "lat": 32.4754327,
@@ -1068,24 +1104,6 @@
   },
   {
     "address": {
-      "unformatted": "איילת השחר, מועדון לחבר",
-      "location": {
-        "lat": 33.0208818,
-        "lng": 35.5770504
-      },
-      "formatted": "Unnamed Road, איילת השחר, Ayelet HaShahar, ישראל",
-      "city": "איילת השחר"
-    },
-    "times": [
-      {
-        "timestamp_start": "2026-12-13T14:00:00.000Z",
-        "timestamp_end": "2026-12-13T18:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/088E7CDD-A991-4362-974D-704D0D0C0751"
-      }
-    ]
-  },
-  {
-    "address": {
       "unformatted": "גולן לוד, קראוון קהילת רמט",
       "location": {
         "lat": 31.9491832,
@@ -1104,19 +1122,19 @@
   },
   {
     "address": {
-      "unformatted": "בית אלפא, מועדון",
+      "unformatted": "איילת השחר, מועדון לחבר",
       "location": {
-        "lat": 32.5155772,
-        "lng": 35.4294417
+        "lat": 33.0208818,
+        "lng": 35.5770504
       },
-      "formatted": "בית אלפא, ישראל",
-      "city": "בית אלפא"
+      "formatted": "Unnamed Road, איילת השחר, Ayelet HaShahar, ישראל",
+      "city": "איילת השחר"
     },
     "times": [
       {
-        "timestamp_start": "2026-12-13T14:30:00.000Z",
-        "timestamp_end": "2026-12-13T18:30:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/3721D300-05B5-49BE-8ADD-1D533FE0C6DF"
+        "timestamp_start": "2026-12-13T14:00:00.000Z",
+        "timestamp_end": "2026-12-13T18:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/088E7CDD-A991-4362-974D-704D0D0C0751"
       }
     ]
   },
@@ -1491,24 +1509,6 @@
   },
   {
     "address": {
-      "unformatted": "שד' שאול המלך 8 תל אביב יפו, אמות המשפט במכון הפילטיס",
-      "location": {
-        "lat": 32.0753205,
-        "lng": 34.7838797
-      },
-      "formatted": "שדרות שאול המלך 8, תל אביב-יפו, 6473307, ישראל",
-      "city": "תל אביב יפו"
-    },
-    "times": [
-      {
-        "timestamp_start": "2026-12-15T08:00:00.000Z",
-        "timestamp_end": "2026-12-15T13:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/5F510DAA-1FF9-4642-8308-00E295A5908D"
-      }
-    ]
-  },
-  {
-    "address": {
       "unformatted": "ארבל אלפי מנשה, אלפי מנשה- באינקובטור",
       "location": {
         "lat": 32.16869655516754,
@@ -1540,6 +1540,24 @@
         "timestamp_start": "2026-12-15T14:00:00.000Z",
         "timestamp_end": "2026-12-15T19:00:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/015E068D-BD83-4B4A-A82E-4F6F98F1D982"
+      }
+    ]
+  },
+  {
+    "address": {
+      "unformatted": "שד' שאול המלך 8 תל אביב יפו, אמות המשפט במכון הפילטיס",
+      "location": {
+        "lat": 32.0753205,
+        "lng": 34.7838797
+      },
+      "formatted": "שדרות שאול המלך 8, תל אביב-יפו, 6473307, ישראל",
+      "city": "תל אביב יפו"
+    },
+    "times": [
+      {
+        "timestamp_start": "2026-12-15T08:00:00.000Z",
+        "timestamp_end": "2026-12-15T13:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/5F510DAA-1FF9-4642-8308-00E295A5908D"
       }
     ]
   },
