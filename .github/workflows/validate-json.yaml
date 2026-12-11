@@ -17,11 +17,10 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: 3.9
+          python-version: '3.12'
 
       - name: Validate addressesGeoPoints.json
         run: python -mjson.tool "addressesGeoPoints.json" > /dev/null
 
       - name: Validate cities
         run: python -mjson.tool "cities.json" > /dev/null
-
