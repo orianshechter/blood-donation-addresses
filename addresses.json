@@ -273,6 +273,11 @@
     },
     "times": [
       {
+        "timestamp_start": "2026-12-30T07:00:00.000Z",
+        "timestamp_end": "2026-12-30T13:30:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/14003813-09BC-45A3-8983-BA22B2AEFAB3"
+      },
+      {
         "timestamp_start": "2026-12-30T14:00:00.000Z",
         "timestamp_end": "2026-12-30T19:00:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/1BCCB4A5-D8B7-4DE4-A4C8-0BF9E67EB96C"
@@ -372,14 +377,14 @@
     },
     "times": [
       {
-        "timestamp_start": "2026-12-30T07:30:00.000Z",
-        "timestamp_end": "2026-12-30T13:30:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/05FF8BB3-3088-434F-9696-DF568F000693"
-      },
-      {
         "timestamp_start": "2026-12-30T14:00:00.000Z",
         "timestamp_end": "2026-12-30T19:00:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/5403FD92-544F-448E-AB21-1A522631BE2F"
+      },
+      {
+        "timestamp_start": "2026-12-30T07:30:00.000Z",
+        "timestamp_end": "2026-12-30T13:30:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/05FF8BB3-3088-434F-9696-DF568F000693"
       }
     ]
   },
@@ -633,14 +638,14 @@
     },
     "times": [
       {
-        "timestamp_start": "2026-12-31T13:30:00.000Z",
-        "timestamp_end": "2026-12-31T18:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/3DF76FDA-7829-4DB0-ADA1-5D2051A85A3F"
-      },
-      {
         "timestamp_start": "2026-12-31T07:30:00.000Z",
         "timestamp_end": "2026-12-31T13:00:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/7C1D2FAB-9AA8-4AF5-8D12-D8060640EDE0"
+      },
+      {
+        "timestamp_start": "2026-12-31T13:30:00.000Z",
+        "timestamp_end": "2026-12-31T18:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/3DF76FDA-7829-4DB0-ADA1-5D2051A85A3F"
       }
     ]
   },
@@ -918,6 +923,24 @@
   },
   {
     "address": {
+      "unformatted": "סוקולוב 4 באר שבע, תחנת מד\"א ב\"ש סוקולוב 4",
+      "location": {
+        "lat": 31.2486918,
+        "lng": 34.7918751
+      },
+      "formatted": "סוקולוב 4, באר שבע, ישראל",
+      "city": "באר שבע"
+    },
+    "times": [
+      {
+        "timestamp_start": "2027-01-01T06:30:00.000Z",
+        "timestamp_end": "2027-01-01T10:45:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/01F13788-D59C-4767-83DC-EC306D3A4A5D"
+      }
+    ]
+  },
+  {
+    "address": {
       "unformatted": "אביאור 7 חדרה, תחנת מד\"א חדרה, - תחנת מד\"א",
       "location": {
         "lat": 32.4445161,
@@ -994,42 +1017,6 @@
   },
   {
     "address": {
-      "unformatted": "סוקולוב 4 באר שבע, תחנת מד\"א ב\"ש סוקולוב 4",
-      "location": {
-        "lat": 31.2486918,
-        "lng": 34.7918751
-      },
-      "formatted": "סוקולוב 4, באר שבע, ישראל",
-      "city": "באר שבע"
-    },
-    "times": [
-      {
-        "timestamp_start": "2027-01-01T06:30:00.000Z",
-        "timestamp_end": "2027-01-01T10:45:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/01F13788-D59C-4767-83DC-EC306D3A4A5D"
-      }
-    ]
-  },
-  {
-    "address": {
-      "unformatted": "שפירא 48 פתח תקווה, מתנ\"ס המרכז",
-      "location": {
-        "lat": 32.0789671,
-        "lng": 34.8871274
-      },
-      "formatted": "שפירא 48, פתח תקווה, ישראל",
-      "city": "פתח תקווה"
-    },
-    "times": [
-      {
-        "timestamp_start": "2027-01-03T13:00:00.000Z",
-        "timestamp_end": "2027-01-03T18:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/99E5DFCB-F44F-4426-A68E-48CFB3CDB654"
-      }
-    ]
-  },
-  {
-    "address": {
       "unformatted": "צפת, המרכז הרפואי זיו בבנין הראשי בלובי מול המעליות",
       "location": {
         "lat": 32.954157,
@@ -1058,6 +1045,24 @@
         "timestamp_start": "2027-01-27T07:00:00.000Z",
         "timestamp_end": "2027-01-27T13:00:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/324782E7-DFCD-4B7E-B2DB-52B836939287"
+      }
+    ]
+  },
+  {
+    "address": {
+      "unformatted": "שפירא 48 פתח תקווה, מתנ\"ס המרכז",
+      "location": {
+        "lat": 32.0789671,
+        "lng": 34.8871274
+      },
+      "formatted": "שפירא 48, פתח תקווה, ישראל",
+      "city": "פתח תקווה"
+    },
+    "times": [
+      {
+        "timestamp_start": "2027-01-03T13:00:00.000Z",
+        "timestamp_end": "2027-01-03T18:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/99E5DFCB-F44F-4426-A68E-48CFB3CDB654"
       }
     ]
   },
@@ -1414,14 +1419,14 @@
     },
     "times": [
       {
-        "timestamp_start": "2027-01-04T14:00:00.000Z",
-        "timestamp_end": "2027-01-04T19:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/D219A3F5-96F0-4368-A1A5-A3AFB64FC0A0"
-      },
-      {
         "timestamp_start": "2027-01-04T07:30:00.000Z",
         "timestamp_end": "2027-01-04T13:30:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/31518990-F2FD-497A-8225-F20120330948"
+      },
+      {
+        "timestamp_start": "2027-01-04T14:00:00.000Z",
+        "timestamp_end": "2027-01-04T19:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/D219A3F5-96F0-4368-A1A5-A3AFB64FC0A0"
       }
     ]
   },
@@ -1630,24 +1635,6 @@
   },
   {
     "address": {
-      "unformatted": "חיפה, אוניברסיטת חיפה - בנין ראשי קומה 600 ליד קפה גרדן",
-      "location": {
-        "lat": 32.7620624,
-        "lng": 35.01984900000001
-      },
-      "formatted": "אוניברסיטת חיפה, אבא חושי 101, חיפה, ישראל",
-      "city": "חיפה"
-    },
-    "times": [
-      {
-        "timestamp_start": "2027-01-06T07:30:00.000Z",
-        "timestamp_end": "2027-01-06T13:30:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/2B6EB162-AFDB-46AB-8894-05A90CA75D4C"
-      }
-    ]
-  },
-  {
-    "address": {
       "unformatted": "מכמורת, בית העם מכמורת",
       "location": {
         "lat": 32.4052537,
@@ -1661,6 +1648,24 @@
         "timestamp_start": "2027-01-06T14:00:00.000Z",
         "timestamp_end": "2027-01-06T19:00:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/6FBECDCB-9155-4A34-BE47-6EAA60B6044C"
+      }
+    ]
+  },
+  {
+    "address": {
+      "unformatted": "חיפה, אוניברסיטת חיפה - בנין ראשי קומה 600 ליד קפה גרדן",
+      "location": {
+        "lat": 32.7620624,
+        "lng": 35.01984900000001
+      },
+      "formatted": "אוניברסיטת חיפה, אבא חושי 101, חיפה, ישראל",
+      "city": "חיפה"
+    },
+    "times": [
+      {
+        "timestamp_start": "2027-01-06T07:30:00.000Z",
+        "timestamp_end": "2027-01-06T13:30:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/2B6EB162-AFDB-46AB-8894-05A90CA75D4C"
       }
     ]
   },
@@ -2229,24 +2234,6 @@
   },
   {
     "address": {
-      "unformatted": "סמטת הרכבת 20 ירושלים, מרכז ספורט קהילתי בריכת ירושלים",
-      "location": {
-        "lat": 31.7624251,
-        "lng": 35.2191828
-      },
-      "formatted": "סמטת, בריכת ירושלים, הרכבת 20, ירושלים, ישראל",
-      "city": "ירושלים"
-    },
-    "times": [
-      {
-        "timestamp_start": "2027-01-14T14:00:00.000Z",
-        "timestamp_end": "2027-01-14T20:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/6EEF554B-32FC-4334-96D3-4320910F1076"
-      }
-    ]
-  },
-  {
-    "address": {
       "unformatted": "אלון שבות, ישיבת אלון שבות - מרכז הרב עמיטל",
       "location": {
         "lat": 31.654871,
@@ -2260,6 +2247,24 @@
         "timestamp_start": "2027-01-14T11:30:00.000Z",
         "timestamp_end": "2027-01-14T17:00:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/3310FD23-A183-4A36-A37E-7CB4967DCE7E"
+      }
+    ]
+  },
+  {
+    "address": {
+      "unformatted": "סמטת הרכבת 20 ירושלים, מרכז ספורט קהילתי בריכת ירושלים",
+      "location": {
+        "lat": 31.7624251,
+        "lng": 35.2191828
+      },
+      "formatted": "סמטת, בריכת ירושלים, הרכבת 20, ירושלים, ישראל",
+      "city": "ירושלים"
+    },
+    "times": [
+      {
+        "timestamp_start": "2027-01-14T14:00:00.000Z",
+        "timestamp_end": "2027-01-14T20:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/6EEF554B-32FC-4334-96D3-4320910F1076"
       }
     ]
   },
