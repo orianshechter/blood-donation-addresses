@@ -495,29 +495,6 @@
   },
   {
     "address": {
-      "unformatted": "יפו 224 ירושלים, התחנה המרכזית - מול הכניסה, במעבר לתחנת הרכבת הקלה",
-      "location": {
-        "lat": 31.7890344,
-        "lng": 35.2033251
-      },
-      "formatted": "יפו 224, ירושלים, ישראל",
-      "city": "ירושלים"
-    },
-    "times": [
-      {
-        "timestamp_start": "2027-01-03T14:00:00.000Z",
-        "timestamp_end": "2027-01-03T20:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/1D17852C-0CE1-4B93-BAEE-137552D3B19B"
-      },
-      {
-        "timestamp_start": "2027-01-03T08:00:00.000Z",
-        "timestamp_end": "2027-01-03T14:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/2C2BCC2E-D04A-4E59-B82D-EA0146257BDA"
-      }
-    ]
-  },
-  {
-    "address": {
       "unformatted": "העוגן 14 טירת כרמל, ביה\"ס אבנר ברזני - כניסה דרך השער האחורי",
       "location": {
         "lat": 32.7644707,
@@ -718,19 +695,24 @@
   },
   {
     "address": {
-      "unformatted": "עפולה, מרכז הרפואי העמק לובי קפיטריה",
+      "unformatted": "העליה השניה 8 חיפה, בי\"ח רמב\"ם - קניון סגול",
       "location": {
-        "lat": 32.6210762,
-        "lng": 35.3165964
+        "lat": 32.8329875,
+        "lng": 34.9857066
       },
-      "formatted": "שדרות יצחק רבין 21, עפולה, 1834111, ישראל",
-      "city": "עפולה"
+      "formatted": "העלייה השנייה 8, חיפה, 3109601, ישראל",
+      "city": "חיפה"
     },
     "times": [
       {
         "timestamp_start": "2027-01-04T07:00:00.000Z",
-        "timestamp_end": "2027-01-04T13:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/B78504A2-5869-4717-919B-7EFC75A030A3"
+        "timestamp_end": "2027-01-04T13:30:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/CFE6C5FD-3E50-4A6B-A650-080FF3984A56"
+      },
+      {
+        "timestamp_start": "2027-01-06T07:00:00.000Z",
+        "timestamp_end": "2027-01-06T13:30:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/837E9C1F-D38D-4138-8AF9-D19B69D6464E"
       }
     ]
   },
@@ -749,6 +731,60 @@
         "timestamp_start": "2027-01-04T14:00:00.000Z",
         "timestamp_end": "2027-01-04T19:00:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/B2CF9AE4-720C-4BF2-BED8-39A1D1D9FACB"
+      }
+    ]
+  },
+  {
+    "address": {
+      "unformatted": "עפולה, מרכז הרפואי העמק לובי קפיטריה",
+      "location": {
+        "lat": 32.6210762,
+        "lng": 35.3165964
+      },
+      "formatted": "שדרות יצחק רבין 21, עפולה, 1834111, ישראל",
+      "city": "עפולה"
+    },
+    "times": [
+      {
+        "timestamp_start": "2027-01-04T07:00:00.000Z",
+        "timestamp_end": "2027-01-04T13:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/B78504A2-5869-4717-919B-7EFC75A030A3"
+      }
+    ]
+  },
+  {
+    "address": {
+      "unformatted": "סתריה, מבנה הספריה",
+      "location": {
+        "lat": 31.889854,
+        "lng": 34.842094
+      },
+      "formatted": "סתריה, ישראל",
+      "city": "סתריה"
+    },
+    "times": [
+      {
+        "timestamp_start": "2027-01-04T14:00:00.000Z",
+        "timestamp_end": "2027-01-04T19:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/7EB4673F-5A12-4DEF-A9EE-6518D25F9673"
+      }
+    ]
+  },
+  {
+    "address": {
+      "unformatted": "תל אביב יפו, בקניון עזריאלי תל אביב בלובי הכניסה בשער קפלן",
+      "location": {
+        "lat": 32.07373854959996,
+        "lng": 34.79099355505527
+      },
+      "formatted": "שער קפלן, ארניה אסוולדו 6, תל אביב-יפו, ישראל",
+      "city": "תל אביב יפו"
+    },
+    "times": [
+      {
+        "timestamp_start": "2027-01-04T13:00:00.000Z",
+        "timestamp_end": "2027-01-04T19:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/F10EF5EA-789F-44FB-A36A-E79A7457AE4C"
       }
     ]
   },
@@ -910,60 +946,19 @@
   },
   {
     "address": {
-      "unformatted": "תל אביב יפו, בקניון עזריאלי תל אביב בלובי הכניסה בשער קפלן",
+      "unformatted": "כביש מעונה נהריה, בי\"ח נהריה מול קפיטרית יעל",
       "location": {
-        "lat": 32.07373854959996,
-        "lng": 34.79099355505527
+        "lat": 33.0144146,
+        "lng": 35.090698
       },
-      "formatted": "שער קפלן, ארניה אסוולדו 6, תל אביב-יפו, ישראל",
-      "city": "תל אביב יפו"
+      "formatted": "המעונה, נהריה, ישראל",
+      "city": "נהריה"
     },
     "times": [
       {
-        "timestamp_start": "2027-01-04T13:00:00.000Z",
-        "timestamp_end": "2027-01-04T19:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/F10EF5EA-789F-44FB-A36A-E79A7457AE4C"
-      }
-    ]
-  },
-  {
-    "address": {
-      "unformatted": "סתריה, מבנה הספריה",
-      "location": {
-        "lat": 31.889854,
-        "lng": 34.842094
-      },
-      "formatted": "סתריה, ישראל",
-      "city": "סתריה"
-    },
-    "times": [
-      {
-        "timestamp_start": "2027-01-04T14:00:00.000Z",
-        "timestamp_end": "2027-01-04T19:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/7EB4673F-5A12-4DEF-A9EE-6518D25F9673"
-      }
-    ]
-  },
-  {
-    "address": {
-      "unformatted": "העליה השניה 8 חיפה, בי\"ח רמב\"ם - קניון סגול",
-      "location": {
-        "lat": 32.8329875,
-        "lng": 34.9857066
-      },
-      "formatted": "העלייה השנייה 8, חיפה, 3109601, ישראל",
-      "city": "חיפה"
-    },
-    "times": [
-      {
-        "timestamp_start": "2027-01-04T07:00:00.000Z",
-        "timestamp_end": "2027-01-04T13:30:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/CFE6C5FD-3E50-4A6B-A650-080FF3984A56"
-      },
-      {
-        "timestamp_start": "2027-01-06T07:00:00.000Z",
-        "timestamp_end": "2027-01-06T13:30:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/837E9C1F-D38D-4138-8AF9-D19B69D6464E"
+        "timestamp_start": "2027-01-05T07:30:00.000Z",
+        "timestamp_end": "2027-01-05T13:30:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/5F5EAE43-586A-4B8E-929E-466128B6978F"
       }
     ]
   },
@@ -1000,60 +995,6 @@
         "timestamp_start": "2027-01-05T07:00:00.000Z",
         "timestamp_end": "2027-01-05T12:00:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/8CFE2AAA-4BCE-4AED-BF3B-0CE731EB85C5"
-      }
-    ]
-  },
-  {
-    "address": {
-      "unformatted": "כביש מעונה נהריה, בי\"ח נהריה מול קפיטרית יעל",
-      "location": {
-        "lat": 33.0144146,
-        "lng": 35.090698
-      },
-      "formatted": "המעונה, נהריה, ישראל",
-      "city": "נהריה"
-    },
-    "times": [
-      {
-        "timestamp_start": "2027-01-05T07:30:00.000Z",
-        "timestamp_end": "2027-01-05T13:30:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/5F5EAE43-586A-4B8E-929E-466128B6978F"
-      }
-    ]
-  },
-  {
-    "address": {
-      "unformatted": "דולב, אולם שמחות-שכונת הדגל ישוב דולב",
-      "location": {
-        "lat": 31.9263057,
-        "lng": 35.1360397
-      },
-      "formatted": "W4GP+GCF, דולב",
-      "city": "דולב"
-    },
-    "times": [
-      {
-        "timestamp_start": "2027-01-05T15:00:00.000Z",
-        "timestamp_end": "2027-01-05T20:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/9458F98D-1D69-4323-BD2A-D1CA1AC0604A"
-      }
-    ]
-  },
-  {
-    "address": {
-      "unformatted": "בית הערבה, מחנה מול נבו",
-      "location": {
-        "lat": 31.807762,
-        "lng": 35.476411
-      },
-      "formatted": "בית הערבה",
-      "city": "בית הערבה"
-    },
-    "times": [
-      {
-        "timestamp_start": "2027-01-05T12:00:00.000Z",
-        "timestamp_end": "2027-01-05T18:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/1E46DE4D-08A8-4803-BFBA-9D4DE77525FF"
       }
     ]
   },
@@ -1105,6 +1046,42 @@
         "timestamp_start": "2027-01-21T13:30:00.000Z",
         "timestamp_end": "2027-01-21T19:00:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/770EA57B-80AD-476A-B643-EF98FB96E387"
+      }
+    ]
+  },
+  {
+    "address": {
+      "unformatted": "דולב, אולם שמחות-שכונת הדגל ישוב דולב",
+      "location": {
+        "lat": 31.9263057,
+        "lng": 35.1360397
+      },
+      "formatted": "W4GP+GCF, דולב",
+      "city": "דולב"
+    },
+    "times": [
+      {
+        "timestamp_start": "2027-01-05T15:00:00.000Z",
+        "timestamp_end": "2027-01-05T20:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/9458F98D-1D69-4323-BD2A-D1CA1AC0604A"
+      }
+    ]
+  },
+  {
+    "address": {
+      "unformatted": "בית הערבה, מחנה מול נבו",
+      "location": {
+        "lat": 31.807762,
+        "lng": 35.476411
+      },
+      "formatted": "בית הערבה",
+      "city": "בית הערבה"
+    },
+    "times": [
+      {
+        "timestamp_start": "2027-01-05T12:00:00.000Z",
+        "timestamp_end": "2027-01-05T18:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/1E46DE4D-08A8-4803-BFBA-9D4DE77525FF"
       }
     ]
   },
@@ -1313,24 +1290,6 @@
   },
   {
     "address": {
-      "unformatted": "חיפה, אוניברסיטת חיפה - בנין ראשי קומה 600 ליד קפה גרדן",
-      "location": {
-        "lat": 32.7620624,
-        "lng": 35.01984900000001
-      },
-      "formatted": "אוניברסיטת חיפה, אבא חושי 101, חיפה, ישראל",
-      "city": "חיפה"
-    },
-    "times": [
-      {
-        "timestamp_start": "2027-01-06T07:30:00.000Z",
-        "timestamp_end": "2027-01-06T13:30:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/2B6EB162-AFDB-46AB-8894-05A90CA75D4C"
-      }
-    ]
-  },
-  {
-    "address": {
       "unformatted": "מכמורת, בית העם מכמורת",
       "location": {
         "lat": 32.4052537,
@@ -1349,19 +1308,19 @@
   },
   {
     "address": {
-      "unformatted": "באר שבע, ביה\"ח סורוקה מסדרון מול בנק הדם בניין ישן",
+      "unformatted": "חיפה, אוניברסיטת חיפה - בנין ראשי קומה 600 ליד קפה גרדן",
       "location": {
-        "lat": 31.2579839,
-        "lng": 34.8002945
+        "lat": 32.7620624,
+        "lng": 35.01984900000001
       },
-      "formatted": "שדרות יצחק רגר 151, באר שבע, ישראל",
-      "city": "באר שבע"
+      "formatted": "אוניברסיטת חיפה, אבא חושי 101, חיפה, ישראל",
+      "city": "חיפה"
     },
     "times": [
       {
         "timestamp_start": "2027-01-06T07:30:00.000Z",
         "timestamp_end": "2027-01-06T13:30:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/C3717A4E-D907-41BB-917C-289156CC0318"
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/2B6EB162-AFDB-46AB-8894-05A90CA75D4C"
       }
     ]
   },
@@ -1380,6 +1339,42 @@
         "timestamp_start": "2027-01-06T14:00:00.000Z",
         "timestamp_end": "2027-01-06T19:00:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/EF6BC87A-6526-4E01-9A7D-B06556818B45"
+      }
+    ]
+  },
+  {
+    "address": {
+      "unformatted": "טבריה, לובי בנין טריגבוהוף",
+      "location": {
+        "lat": 32.795859,
+        "lng": 35.530973
+      },
+      "formatted": "טבריה, ישראל",
+      "city": "טבריה"
+    },
+    "times": [
+      {
+        "timestamp_start": "2027-01-06T07:00:00.000Z",
+        "timestamp_end": "2027-01-06T13:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/3F86A5A5-4B1B-4054-811A-82176D913C00"
+      }
+    ]
+  },
+  {
+    "address": {
+      "unformatted": "ריינה, ליד המועצה",
+      "location": {
+        "lat": 32.719924,
+        "lng": 35.317654
+      },
+      "formatted": "ריינה, ישראל",
+      "city": "ריינה"
+    },
+    "times": [
+      {
+        "timestamp_start": "2027-01-06T12:00:00.000Z",
+        "timestamp_end": "2027-01-06T18:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/B4FA8E8F-ECD3-4C01-8FD6-003081A8B33A"
       }
     ]
   },
@@ -1421,37 +1416,19 @@
   },
   {
     "address": {
-      "unformatted": "ריינה, ליד המועצה",
+      "unformatted": "באר שבע, ביה\"ח סורוקה מסדרון מול בנק הדם בניין ישן",
       "location": {
-        "lat": 32.719924,
-        "lng": 35.317654
+        "lat": 31.2579839,
+        "lng": 34.8002945
       },
-      "formatted": "ריינה, ישראל",
-      "city": "ריינה"
+      "formatted": "שדרות יצחק רגר 151, באר שבע, ישראל",
+      "city": "באר שבע"
     },
     "times": [
       {
-        "timestamp_start": "2027-01-06T12:00:00.000Z",
-        "timestamp_end": "2027-01-06T18:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/B4FA8E8F-ECD3-4C01-8FD6-003081A8B33A"
-      }
-    ]
-  },
-  {
-    "address": {
-      "unformatted": "טבריה, לובי בנין טריגבוהוף",
-      "location": {
-        "lat": 32.795859,
-        "lng": 35.530973
-      },
-      "formatted": "טבריה, ישראל",
-      "city": "טבריה"
-    },
-    "times": [
-      {
-        "timestamp_start": "2027-01-06T07:00:00.000Z",
-        "timestamp_end": "2027-01-06T13:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/3F86A5A5-4B1B-4054-811A-82176D913C00"
+        "timestamp_start": "2027-01-06T07:30:00.000Z",
+        "timestamp_end": "2027-01-06T13:30:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/C3717A4E-D907-41BB-917C-289156CC0318"
       }
     ]
   },
@@ -1575,14 +1552,14 @@
     },
     "times": [
       {
-        "timestamp_start": "2027-01-07T14:00:00.000Z",
-        "timestamp_end": "2027-01-07T19:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/FE8F23D7-ABE1-472B-B7D8-C506F3DC5761"
-      },
-      {
         "timestamp_start": "2027-01-07T07:30:00.000Z",
         "timestamp_end": "2027-01-07T13:30:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/7F53407B-0E67-4E49-B03E-3600CB2C8839"
+      },
+      {
+        "timestamp_start": "2027-01-07T14:00:00.000Z",
+        "timestamp_end": "2027-01-07T19:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/FE8F23D7-ABE1-472B-B7D8-C506F3DC5761"
       }
     ]
   },
@@ -1696,57 +1673,6 @@
   },
   {
     "address": {
-      "unformatted": "החשמונאים 75 קרית מוצקין, רח' החשמונאים 75 קרית מוצקין, - תחנת מד\"א",
-      "location": {
-        "lat": 32.8440668,
-        "lng": 35.0802042
-      },
-      "formatted": "החשמונאים 75, קרית מוצקין, ישראל",
-      "city": "קרית מוצקין"
-    },
-    "times": [
-      {
-        "timestamp_start": "2027-01-08T06:00:00.000Z",
-        "timestamp_end": "2027-01-08T10:30:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/9D19698F-95E7-4A6B-9302-274B591A5408"
-      },
-      {
-        "timestamp_start": "2027-01-15T06:00:00.000Z",
-        "timestamp_end": "2027-01-15T10:30:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/9B4A6D54-8B12-412E-BBCE-7FFE32EDF15A"
-      },
-      {
-        "timestamp_start": "2027-01-22T06:00:00.000Z",
-        "timestamp_end": "2027-01-22T10:30:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/A1B531E5-EA56-4C8A-BB04-55522B3991E7"
-      },
-      {
-        "timestamp_start": "2027-01-29T06:00:00.000Z",
-        "timestamp_end": "2027-01-29T10:30:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/E5F1E89C-83DB-41F6-9CAC-217BD2B69686"
-      }
-    ]
-  },
-  {
-    "address": {
-      "unformatted": "המכבים 30 פתח תקווה, תחנת מד\"א פ\"ת, - תחנת מד\"א",
-      "location": {
-        "lat": 32.0977297,
-        "lng": 34.88682310000001
-      },
-      "formatted": "המכבים 30, פתח תקווה, ישראל",
-      "city": "פתח תקווה"
-    },
-    "times": [
-      {
-        "timestamp_start": "2027-01-08T07:00:00.000Z",
-        "timestamp_end": "2027-01-08T11:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/2DDBFFF5-B872-493C-8616-CF36328751FB"
-      }
-    ]
-  },
-  {
-    "address": {
       "unformatted": "אביאור 7 חדרה, תחנת מד\"א חדרה, - תחנת מד\"א",
       "location": {
         "lat": 32.4445161,
@@ -1780,6 +1706,24 @@
   },
   {
     "address": {
+      "unformatted": "המכבים 30 פתח תקווה, תחנת מד\"א פ\"ת, - תחנת מד\"א",
+      "location": {
+        "lat": 32.0977297,
+        "lng": 34.88682310000001
+      },
+      "formatted": "המכבים 30, פתח תקווה, ישראל",
+      "city": "פתח תקווה"
+    },
+    "times": [
+      {
+        "timestamp_start": "2027-01-08T07:00:00.000Z",
+        "timestamp_end": "2027-01-08T11:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/2DDBFFF5-B872-493C-8616-CF36328751FB"
+      }
+    ]
+  },
+  {
+    "address": {
       "unformatted": "חיפה, רח' יצחק שדה 10 (תחנה נגישה), - תחנת מד\"א",
       "location": {
         "lat": 32.824678,
@@ -1808,6 +1752,39 @@
         "timestamp_start": "2027-01-29T06:00:00.000Z",
         "timestamp_end": "2027-01-29T10:30:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/028DF659-392F-42FF-9B84-3F40173FD171"
+      }
+    ]
+  },
+  {
+    "address": {
+      "unformatted": "החשמונאים 75 קרית מוצקין, רח' החשמונאים 75 קרית מוצקין, - תחנת מד\"א",
+      "location": {
+        "lat": 32.8440668,
+        "lng": 35.0802042
+      },
+      "formatted": "החשמונאים 75, קרית מוצקין, ישראל",
+      "city": "קרית מוצקין"
+    },
+    "times": [
+      {
+        "timestamp_start": "2027-01-08T06:00:00.000Z",
+        "timestamp_end": "2027-01-08T10:30:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/9D19698F-95E7-4A6B-9302-274B591A5408"
+      },
+      {
+        "timestamp_start": "2027-01-15T06:00:00.000Z",
+        "timestamp_end": "2027-01-15T10:30:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/9B4A6D54-8B12-412E-BBCE-7FFE32EDF15A"
+      },
+      {
+        "timestamp_start": "2027-01-22T06:00:00.000Z",
+        "timestamp_end": "2027-01-22T10:30:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/A1B531E5-EA56-4C8A-BB04-55522B3991E7"
+      },
+      {
+        "timestamp_start": "2027-01-29T06:00:00.000Z",
+        "timestamp_end": "2027-01-29T10:30:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/E5F1E89C-83DB-41F6-9CAC-217BD2B69686"
       }
     ]
   },
@@ -1926,24 +1903,6 @@
   },
   {
     "address": {
-      "unformatted": "שאר ישוב, בבית העם",
-      "location": {
-        "lat": 33.2263492,
-        "lng": 35.6468357
-      },
-      "formatted": "שאר ישוב, ישראל",
-      "city": "שאר ישוב"
-    },
-    "times": [
-      {
-        "timestamp_start": "2027-01-11T14:00:00.000Z",
-        "timestamp_end": "2027-01-11T18:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/9FD5F3E3-BC00-4910-95E6-58960BFB088E"
-      }
-    ]
-  },
-  {
-    "address": {
       "unformatted": "חדר מליאה במועצה אזורית מטה בנימין",
       "location": {
         "lat": 31.9485955,
@@ -1957,6 +1916,24 @@
         "timestamp_start": "2027-01-11T07:00:00.000Z",
         "timestamp_end": "2027-01-11T13:00:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/D41593C4-59A6-4045-903F-365DAE9FA8EA"
+      }
+    ]
+  },
+  {
+    "address": {
+      "unformatted": "שאר ישוב, בבית העם",
+      "location": {
+        "lat": 33.2263492,
+        "lng": 35.6468357
+      },
+      "formatted": "שאר ישוב, ישראל",
+      "city": "שאר ישוב"
+    },
+    "times": [
+      {
+        "timestamp_start": "2027-01-11T14:00:00.000Z",
+        "timestamp_end": "2027-01-11T18:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/9FD5F3E3-BC00-4910-95E6-58960BFB088E"
       }
     ]
   },
@@ -2288,14 +2265,14 @@
     },
     "times": [
       {
-        "timestamp_start": "2027-01-14T14:00:00.000Z",
-        "timestamp_end": "2027-01-14T19:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/4652C287-D766-4CE3-8E79-86E644778EAA"
-      },
-      {
         "timestamp_start": "2027-01-14T07:30:00.000Z",
         "timestamp_end": "2027-01-14T13:30:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/FC8FDEF0-914B-4FA5-A355-625B23B2E15F"
+      },
+      {
+        "timestamp_start": "2027-01-14T14:00:00.000Z",
+        "timestamp_end": "2027-01-14T19:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/4652C287-D766-4CE3-8E79-86E644778EAA"
       }
     ]
   },
@@ -2319,24 +2296,6 @@
   },
   {
     "address": {
-      "unformatted": "כפר סאלד, פינה חמה",
-      "location": {
-        "lat": 33.196035,
-        "lng": 35.657993
-      },
-      "formatted": "כפר סאלד, ישראל",
-      "city": "כפר סאלד"
-    },
-    "times": [
-      {
-        "timestamp_start": "2027-01-17T15:00:00.000Z",
-        "timestamp_end": "2027-01-17T19:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/AD9F8D8E-4891-474F-86FA-CB11D24456D1"
-      }
-    ]
-  },
-  {
-    "address": {
       "unformatted": "נעלה, במבנה הרב תכליתי (מתחת לבית הכנסת)",
       "location": {
         "lat": 31.962104535906743,
@@ -2355,19 +2314,19 @@
   },
   {
     "address": {
-      "unformatted": "מורשת, אולם חנה",
+      "unformatted": "כפר סאלד, פינה חמה",
       "location": {
-        "lat": 32.8258373,
-        "lng": 35.2320268
+        "lat": 33.196035,
+        "lng": 35.657993
       },
-      "formatted": "מורשת, ישראל",
-      "city": "מורשת"
+      "formatted": "כפר סאלד, ישראל",
+      "city": "כפר סאלד"
     },
     "times": [
       {
         "timestamp_start": "2027-01-17T15:00:00.000Z",
-        "timestamp_end": "2027-01-17T20:30:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/186BF27A-49FF-4F19-8935-58CE9491F0D0"
+        "timestamp_end": "2027-01-17T19:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/AD9F8D8E-4891-474F-86FA-CB11D24456D1"
       }
     ]
   },
@@ -2386,6 +2345,24 @@
         "timestamp_start": "2027-01-17T12:00:00.000Z",
         "timestamp_end": "2027-01-17T17:00:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/932DFBEC-316B-4249-9A08-AEAE415998F7"
+      }
+    ]
+  },
+  {
+    "address": {
+      "unformatted": "מורשת, אולם חנה",
+      "location": {
+        "lat": 32.8258373,
+        "lng": 35.2320268
+      },
+      "formatted": "מורשת, ישראל",
+      "city": "מורשת"
+    },
+    "times": [
+      {
+        "timestamp_start": "2027-01-17T15:00:00.000Z",
+        "timestamp_end": "2027-01-17T20:30:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/186BF27A-49FF-4F19-8935-58CE9491F0D0"
       }
     ]
   },
@@ -2545,24 +2522,6 @@
   },
   {
     "address": {
-      "unformatted": "מאיר 43 חיפה, בית אליהו",
-      "location": {
-        "lat": 32.8175828,
-        "lng": 34.9903859
-      },
-      "formatted": "מאיר רוטברג 43, חיפה, ישראל",
-      "city": "חיפה"
-    },
-    "times": [
-      {
-        "timestamp_start": "2027-01-21T13:00:00.000Z",
-        "timestamp_end": "2027-01-21T19:00:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/9C142FBB-916F-40C6-AD00-105277E83D88"
-      }
-    ]
-  },
-  {
-    "address": {
       "unformatted": "אליהו מני 4 ירושלים, הבסיס של המייק",
       "location": {
         "lat": 31.7859805,
@@ -2576,6 +2535,24 @@
         "timestamp_start": "2027-01-21T13:00:00.000Z",
         "timestamp_end": "2027-01-21T18:30:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/11E2725E-559F-4358-8ED8-BC7650E9AF1A"
+      }
+    ]
+  },
+  {
+    "address": {
+      "unformatted": "מאיר 43 חיפה, בית אליהו",
+      "location": {
+        "lat": 32.8175828,
+        "lng": 34.9903859
+      },
+      "formatted": "מאיר רוטברג 43, חיפה, ישראל",
+      "city": "חיפה"
+    },
+    "times": [
+      {
+        "timestamp_start": "2027-01-21T13:00:00.000Z",
+        "timestamp_end": "2027-01-21T19:00:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/9C142FBB-916F-40C6-AD00-105277E83D88"
       }
     ]
   },
@@ -2671,24 +2648,6 @@
   },
   {
     "address": {
-      "unformatted": "הפסגה 8 ירושלים, בית הארחה בית וגן ירושלים",
-      "location": {
-        "lat": 31.77053489999999,
-        "lng": 35.182077
-      },
-      "formatted": "רח' הפסגה 8 ירושלים IL 91163, הפסגה 8, ירושלים, ישראל",
-      "city": "ירושלים"
-    },
-    "times": [
-      {
-        "timestamp_start": "2027-01-28T15:00:00.000Z",
-        "timestamp_end": "2027-01-28T20:30:00.000Z",
-        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/16E58BA2-A6B0-43CE-B96F-AD256278EE72"
-      }
-    ]
-  },
-  {
-    "address": {
       "unformatted": "טירת כרמל, מול פיצה פאפינו, כניסה דרומית",
       "location": {
         "lat": 32.7605838,
@@ -2738,6 +2697,24 @@
         "timestamp_start": "2027-01-28T14:00:00.000Z",
         "timestamp_end": "2027-01-28T18:00:00.000Z",
         "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/20EAAD55-78BF-4B2E-B5BF-F293A963310F"
+      }
+    ]
+  },
+  {
+    "address": {
+      "unformatted": "הפסגה 8 ירושלים, בית הארחה בית וגן ירושלים",
+      "location": {
+        "lat": 31.77053489999999,
+        "lng": 35.182077
+      },
+      "formatted": "רח' הפסגה 8 ירושלים IL 91163, הפסגה 8, ירושלים, ישראל",
+      "city": "ירושלים"
+    },
+    "times": [
+      {
+        "timestamp_start": "2027-01-28T15:00:00.000Z",
+        "timestamp_end": "2027-01-28T20:30:00.000Z",
+        "schedulingUrl": "https://bd.mda.org.il/#/pub-schedule/16E58BA2-A6B0-43CE-B96F-AD256278EE72"
       }
     ]
   },
